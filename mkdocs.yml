@@ -1,0 +1,50 @@
+site_name: LLM 学习笔记
+site_description: 从机器学习基础到 Transformer、模型训练与论文复现的个人学习记录。
+site_url: https://sunrise690.github.io/llm-learning/
+repo_url: https://github.com/sunrise690/llm-learning
+repo_name: sunrise690/llm-learning
+docs_dir: docs
+site_dir: site
+theme:
+  name: material
+  language: zh
+  font: false
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+    - search.highlight
+  palette:
+    primary: white
+    accent: blue
+nav:
+  - 开始学习: index.md
+  - 学习路线: roadmap.md
+  - 日常工作流: workflow.md
+  - 网站使用与发布: getting-started.md
+  - 动手实验:
+      - NumPy 线性回归: experiments/linear-regression.md
+  - 每周记录:
+      - 第 1 周: weekly/week-01.md
+  - 记录模板:
+      - 课程笔记: note-templates/course-note.md
+      - 论文阅读: note-templates/paper-note.md
+      - 实验记录: note-templates/experiment.md
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.arithmatex:
+      generic: true
+extra_css:
+  - assets/stylesheets/extra.css
+extra_javascript:
+  - assets/javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
